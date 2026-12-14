@@ -1,0 +1,22 @@
+<!-- @dsCard group="Brand" height=520 page -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Languages — preview</title></head>
+<body>
+<div id="root" style="padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px"></div>
+<script>
+  var D = window.Ds_9df278, h = React.createElement;
+  function Col(props){ return h('section', {lang:props.lang, dir:props.dir, style:{display:'grid',gap:20,alignContent:'start',padding:24,background:'var(--surface-raised)',border:'1px solid var(--border-default)'}}, props.children); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(Col, {lang:'zh-Hans', dir:'ltr'},
+      h(D.SectionHeading, {variant:'marker', eyebrow:'私人定制', title:'长江三峡 · 慢旅行', intro:'从重庆顺流而下至宜昌，私人游船，专属向导。'}),
+      h('div', {className:'ds-row'}, h(D.Button, {arrow:true}, '开始规划'), h(D.Button, {variant:'secondary'}, '查看行程')),
+      h(D.DayItem, {first:true, last:true, day:3, date:'2026年12月17日', weekday:'星期四', title:'巫峡与神女峰', overnight:'游船', transport:'私人游船', labels:{day:'第', overnight:'住宿', transport:'交通'}}, '上午九点出发，午餐在上层甲板享用。')),
+    h(Col, {lang:'ar', dir:'rtl'},
+      h(D.SectionHeading, {variant:'marker', eyebrow:'رحلات مصممة لك', title:'رحلات خاصة في الصين', intro:'من تشونغتشينغ إلى ييتشانغ على متن قارب خاص مع مرشد خاص.'}),
+      h('div', {className:'ds-row'}, h(D.Button, {arrow:true}, 'ابدأ التخطيط'), h(D.Button, {variant:'secondary'}, 'عرض الرحلات')),
+      h(D.RouteProgress, {stops:['تشونغتشينغ','الممرات الثلاثة','ييتشانغ','ووهان'], current:1}))
+  ));
+</script>
+</body>
+</html>

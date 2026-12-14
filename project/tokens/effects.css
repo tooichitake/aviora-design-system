@@ -1,0 +1,26 @@
+:root{
+/* Both source templates are square-cornered; only icon discs, route stops and avatars are round. */
+--radius-none:0;--radius-sm:2px;--radius-round:50%;
+--shadow-xs:0 1px 2px rgba(29,33,36,.06);
+--shadow-nav:0 2px 12px rgba(0,0,0,.06);
+--shadow-card:0 1px 0 rgba(29,33,36,.04),0 8px 24px -14px rgba(29,33,36,.18);
+--shadow-card-hover:0 18px 40px -18px rgba(29,33,36,.32);
+--shadow-panel:0 24px 48px -16px rgba(46,63,97,.35);
+--shadow-float:0 30px 60px -20px rgba(29,33,36,.45);
+--focus-ring:0 0 0 3px rgba(141,112,59,.32);/* @kind shadow */
+--overlay-photo:linear-gradient(180deg,rgba(29,33,36,.15),rgba(29,33,36,.55));/* @kind color */
+--overlay-hero:linear-gradient(180deg,rgba(29,33,36,.45) 0%,rgba(29,33,36,0) 26%,rgba(29,33,36,0) 50%,rgba(29,33,36,.7) 100%);/* @kind color */
+--overlay-caption:linear-gradient(180deg,rgba(29,33,36,0) 40%,rgba(29,33,36,.78) 100%);/* @kind color */
+--overlay-navy:linear-gradient(90deg,rgba(46,63,97,.92) 0%,rgba(46,63,97,.55) 55%,rgba(46,63,97,0) 100%);/* @kind color */
+--glass-navy:rgba(46,63,97,.72);/* @kind color */
+--glass-light:rgba(255,255,255,.82);/* @kind color */
+--blur-glass:14px;/* @kind other */
+--rule-accent:1px solid var(--gold-600);/* @kind other */
+--marker-bar:2px;/* @kind spacing */
+--photo-zoom:1.06;/* @kind other */
+--ease-out:cubic-bezier(.22,.61,.36,1);/* @kind other */
+--ease-in-out:cubic-bezier(.65,0,.35,1);/* @kind other */
+--dur-fast:150ms;/* @kind other */
+--dur-base:300ms;/* @kind other */
+--dur-slow:700ms;/* @kind other */
+}

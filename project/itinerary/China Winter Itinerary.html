@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>China Winter Travel Itinerary</title>
+<link rel="stylesheet" href="../styles.css">
+<script src="./doc-page.js"></script>
+<style>
+doc-page:not(:defined){visibility:hidden}
+a{color:var(--gold-600);text-decoration:none}a:hover{color:var(--navy-900);text-decoration:underline}
+.page{font-family:var(--font-sans);color:var(--gray-700);font-size:9.5pt;line-height:1.6}
+.sheet{height:100%;display:flex;flex-direction:column;padding:0 16mm 11mm;box-sizing:border-box;position:relative}
+.run{display:flex;justify-content:space-between;align-items:center;gap:6mm;height:13mm;flex:none;font-size:7pt;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--gray-500);border-bottom:1px solid var(--gray-300)}
+.run b{font-weight:600;color:var(--navy-900)}
+.run .pg{color:var(--gold-600);font-weight:600}
+.run .r{display:flex;gap:5mm}
+.bleed{margin:0 -16mm}
+.photo{margin-top:0;margin-bottom:0;flex:none}
+.photo .imgs{display:flex;gap:2mm;height:66mm}
+.photo img{flex:1;min-width:0;height:100%;object-fit:cover;display:block}
+.photo figcaption{display:flex;gap:6mm;padding:2.2mm 16mm 0;font-size:7.5pt;font-style:italic;font-weight:300;color:var(--gray-500)}
+.chapter{padding:7mm 0 3mm;flex:none}
+.marker{width:2px;height:7mm;background:var(--coral-500);margin-bottom:3mm}
+.eyebrow{margin:0 0 1.5mm;font-size:7.5pt;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-600)}
+h1{margin:0;font:400 27pt/1.12 var(--font-display);color:var(--navy-900);text-wrap:balance}
+.lede{margin:2.5mm 0 0;font-size:10pt;font-weight:300;color:var(--gray-700);max-width:150mm;text-wrap:pretty}
+.days{list-style:none;margin:2mm 0 0;padding:0;flex:none}
+.day{display:grid;grid-template-columns:27mm minmax(0,1fr);column-gap:6mm;padding:3.4mm 0;border-top:1px solid var(--gray-300);break-inside:avoid}
+.day:first-child{border-top:1px solid var(--gold-600)}
+.dn{display:flex;flex-direction:column;gap:.4mm}
+.dn .k{font-size:6.5pt;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-600)}
+.dn .n{font:400 22pt/1 var(--font-display);color:var(--gold-600)}
+.dn .n.sm{font-size:14pt;line-height:1.15}
+.dn .d{margin-top:1.2mm;font-size:8pt;font-weight:500;color:var(--ink-900);line-height:1.35}
+.dn .w{font-size:7.5pt;color:var(--gray-500);line-height:1.35}
+.day h3{margin:0 0 1mm;font:400 13pt/1.25 var(--font-display);color:var(--navy-900)}
+.day p{margin:0;text-wrap:pretty}
+.meta{display:flex;flex-wrap:wrap;gap:1mm 7mm;margin:1.8mm 0 0;font-size:8pt;line-height:1.4}
+.meta div{display:flex;gap:2mm}
+.meta dt{font-weight:600;font-size:6.5pt;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-700);padding-top:.35mm}
+.meta dd{margin:0;color:var(--ink-900)}
+.note{margin-top:auto;background:var(--gold-100);padding:4mm 5mm;font-size:8.5pt;line-height:1.55;color:var(--gray-700);display:grid;grid-template-columns:22mm minmax(0,1fr);gap:4mm;flex:none}
+.note .k{font-size:6.5pt;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-700);padding-top:.5mm}
+.note p{margin:0;text-wrap:pretty}
+.note p+p{margin-top:1mm}
+/* Cover */
+.cover-photo{position:relative;height:150mm;flex:none;overflow:hidden}
+.cover-photo img{position:absolute;right:0;top:0;width:165%;height:auto;display:block}
+.cover-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,33,36,.45) 0%,rgba(29,33,36,0) 28%,rgba(29,33,36,0) 45%,rgba(29,33,36,.62) 100%)}
+.cover-photo .run{position:absolute;z-index:1;left:16mm;right:16mm;top:0;color:rgba(255,255,255,.85);border-bottom-color:rgba(255,255,255,.3)}
+.cover-photo .run b{color:#fff}
+.cover-photo .run .pg{color:var(--gold-200)}
+.cover-title{position:absolute;z-index:1;left:16mm;right:16mm;bottom:30mm;color:#fff}
+.cover-title .marker{height:9mm}
+.cover-title .eyebrow{color:var(--gold-200);font-size:8pt}
+.cover-title h1{color:#fff;font-size:40pt;line-height:1.05;max-width:150mm}
+.cover-cap{position:absolute;z-index:1;right:16mm;bottom:24mm;font-size:7.5pt;font-style:italic;font-weight:300;color:rgba(255,255,255,.85)}
+.panel{position:relative;z-index:2;margin:-20mm 0 0;background:var(--navy-900);color:#fff;padding:7mm 9mm 6mm;box-shadow:var(--shadow-panel);flex:none}
+.panel h2{margin:0 0 3mm;font:400 17pt/1.2 var(--font-display);color:#fff;display:flex;align-items:center;gap:3mm}
+.panel h2::before{content:"";width:2px;height:6mm;background:var(--coral-500)}
+.ov{width:100%;border-collapse:collapse;font-size:9pt}
+.ov th{text-align:left;font-size:6.5pt;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--navy-200);padding:0 0 2mm;border-bottom:1px solid rgba(255,255,255,.25)}
+.ov td{padding:2.1mm 0;border-bottom:1px solid rgba(255,255,255,.12);color:#fff}
+.ov td:first-child{color:var(--navy-200);width:38mm}
+.ov td:last-child,.ov th:last-child{text-align:right}
+.ov td:last-child{font:400 12pt/1 var(--font-display);color:var(--gold-200)}
+.ov tr:last-child td{border-bottom:0}
+.cover-lede{margin:7mm 0 0;font:400 13pt/1.45 var(--font-display);color:var(--navy-900);text-wrap:pretty;flex:none}
+/* Notes page */
+.ngrid{display:grid;grid-template-columns:1fr 1fr;gap:6mm 10mm;margin-top:3mm;flex:none}
+.ngrid h3{margin:0 0 1.2mm;font:400 13pt/1.25 var(--font-display);color:var(--navy-900)}
+.ngrid h3::after{content:"";display:block;width:12mm;height:3px;margin-top:1.8mm;border-top:1px solid var(--gold-600);border-bottom:1px solid var(--gold-600)}
+.ngrid p{margin:2mm 0 0;text-wrap:pretty}
+.official{margin:7mm 0 0;padding:3.5mm 0;border-top:1px solid var(--gray-300);border-bottom:1px solid var(--gray-300);font-size:8.5pt;flex:none}
+.official b{font-weight:600;color:var(--ink-900)}
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1.5mm;margin-top:7mm;flex:none}
+.strip figure{margin:0}
+.strip img{width:100%;height:22mm;object-fit:cover;display:block}
+.strip figcaption{font-size:6.5pt;font-weight:600;color:var(--gold-600);padding-top:1mm;letter-spacing:.1em}
+.credits{margin-top:4mm;flex:none}
+.credits h3{margin:0 0 2mm;font:400 13pt/1.25 var(--font-display);color:var(--navy-900)}
+.credits ol{margin:0;padding:0;list-style:none;counter-reset:c;font-size:8pt;line-height:1.55}
+.credits li{counter-increment:c;display:grid;grid-template-columns:6mm minmax(0,1fr)}
+.credits li::before{content:counter(c,decimal-leading-zero);font-weight:600;font-size:6.5pt;color:var(--gold-600);padding-top:.4mm}
+</style>
+</head>
+<body>
+<doc-page size="a4">
+
+<section class="page" id="p1" data-screen-label="01 Cover">
+<div class="sheet">
+<div class="cover-photo bleed">
+<img src="../assets/photos/li-river.jpg" alt="Li River scenery in the Guilin region">
+<div class="run"><b>China Winter Travel Itinerary</b><span class="r"><span>15 Dec 2026 - 5 Jan 2027</span><span class="pg">01 / 08</span></span></div>
+<div class="cover-title"><div class="marker"></div><p class="eyebrow">15 December 2026 to 5 January 2027</p><h1>China Winter Travel Itinerary</h1></div>
+<div class="cover-cap">Li River scenery in the Guilin region</div>
+</div>
+<div class="panel">
+<h2>Journey overview</h2>
+<table class="ov">
+<thead><tr><th>Dates</th><th>Destination</th><th>Nights</th></tr></thead>
+<tbody>
+<tr><td>15-18 Dec</td><td>Chongqing</td><td>4</td></tr>
+<tr><td>19-21 Dec</td><td>Vista Aurora cruise</td><td>3</td></tr>
+<tr><td>22-23 Dec</td><td>Yichang</td><td>2</td></tr>
+<tr><td>24-27 Dec</td><td>Wuhan</td><td>4</td></tr>
+<tr><td>28-30 Dec</td><td>Changsha</td><td>3</td></tr>
+<tr><td>31 Dec and 4 Jan</td><td>Guilin</td><td>2</td></tr>
+<tr><td>1-3 Jan</td><td>Yangshuo</td><td>3</td></tr>
+</tbody>
+</table>
+</div>
+<p class="cover-lede">A 22-day journey from Chongqing through the Three Gorges, followed by Yichang, Wuhan, Changsha, Guilin and Yangshuo.</p>
+<aside class="note"><span class="k">Notes</span><div><p>Travel from Yichang to Wuhan by high-speed train on 24 December, then continue the original suggested sightseeing route. Departure from Guilin on 5 January is provisional. Photographs show the destinations in different seasons.</p></div></aside>
+</div>
+</section>
+
+<section class="page" id="p2" data-screen-label="02 Chongqing and Wulong">
+<div class="sheet">
+<div class="run"><b>China Winter Travel Itinerary</b><span class="r"><span>15 Dec 2026 - 5 Jan 2027</span><span class="pg">02 / 08</span></span></div>
+<figure class="photo bleed"><div class="imgs" style="height:46mm"><img src="../assets/photos/hongyadong.jpg" alt="Hongyadong at night, Chongqing"><img src="../assets/photos/three-bridges.jpg" alt="Three Natural Bridges, Wulong"></div><figcaption><span>Hongyadong at night, Chongqing</span><span>Three Natural Bridges, Wulong</span></figcaption></figure>
+<div class="chapter"><div class="marker"></div><p class="eyebrow">15 to 19 December 2026</p><h1>Chongqing and Wulong</h1><p class="lede">City landmarks, giant pandas and a full-day excursion to Wulong.</p></div>
+<ol class="days">
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">1</span><span class="d">15 Dec 2026</span><span class="w">Tuesday</span></div><div><h3>Arrival in Chongqing</h3><p>Airport or railway station pickup, followed by transfer to the hotel. The rest of the day is free for independent exploration or rest.</p><dl class="meta"><div><dt>Overnight</dt><dd>Chongqing</dd></div><div><dt>Transport</dt><dd>Arrival transfer</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">2</span><span class="d">16 Dec 2026</span><span class="w">Wednesday</span></div><div><h3>Three Natural Bridges and Fairy Mountain</h3><p>Hotel pickup; visit the Three Natural Bridges in Wulong, then Fairy Mountain. Return to your hotel in central Chongqing.</p><dl class="meta"><div><dt>Overnight</dt><dd>Chongqing</dd></div><div><dt>Transport</dt><dd>Full-day vehicle excursion</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">3</span><span class="d">17 Dec 2026</span><span class="w">Thursday</span></div><div><h3>Pandas and Chongqing city sights</h3><p>Hotel - Chongqing Zoo to see the giant pandas - Yangtze River Cableway - Liziba Monorail Viewing Platform - Eling Walkway - Three Gorges Museum - Hongyadong - hotel.</p><dl class="meta"><div><dt>Overnight</dt><dd>Chongqing</dd></div><div><dt>Transport</dt><dd>City sightseeing vehicle; walking at attractions</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">4</span><span class="d">18 Dec 2026</span><span class="w">Friday</span></div><div><h3>Free day in Chongqing</h3><p>A full day at leisure. Explore independently, shop, enjoy local food or rest at the hotel. No private vehicle is arranged.</p><dl class="meta"><div><dt>Overnight</dt><dd>Chongqing</dd></div><div><dt>Transport</dt><dd>Independent travel; no private vehicle</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">5</span><span class="d">19 Dec 2026</span><span class="w">Saturday</span></div><div><h3>Historic streets and cruise embarkation</h3><p>Jiefangbei - Shancheng Trail - Kuixinglou - Longmenhao Old Street - Xiahaoli. Transfer to the designated pier and board Vista Aurora.</p><dl class="meta"><div><dt>Overnight</dt><dd>On board Vista Aurora</dd></div><div><dt>Transport</dt><dd>City sightseeing and pier transfer</dd></div></dl></div></li>
+</ol>
+<aside class="note"><span class="k">Notes</span><div><p>The Three Gorges Museum remains scheduled for 17 December. No private vehicle is arranged on 18 December. Keep sufficient time for cruise boarding on 19 December.</p></div></aside>
+</div>
+</section>
+
+<section class="page" id="p3" data-screen-label="03 Yangtze Cruise and Yichang">
+<div class="sheet">
+<div class="run"><b>China Winter Travel Itinerary</b><span class="r"><span>15 Dec 2026 - 5 Jan 2027</span><span class="pg">03 / 08</span></span></div>
+<figure class="photo bleed"><div class="imgs"><img src="../assets/photos/wu-gorge.jpg" alt="Wu Gorge on the Yangtze River" style="object-position:50% 40%"></div><figcaption><span>Wu Gorge on the Yangtze River</span></figcaption></figure>
+<div class="chapter"><div class="marker"></div><p class="eyebrow">19 to 24 December 2026</p><h1>Yangtze River Cruise and Yichang</h1><p class="lede">Vista Aurora downstream cruise from Chongqing to Yichang, with embarkation on 19 December.</p></div>
+<ol class="days">
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n sm">6 and 7</span><span class="d">20 and 21 Dec 2026</span><span class="w">Sunday and Monday</span></div><div><h3>Yangtze River cruise</h3><p>Enjoy the river scenery, onboard facilities and the cruise operator's scheduled activities and shore excursions.</p><dl class="meta"><div><dt>Overnight</dt><dd>On board Vista Aurora</dd></div><div><dt>Transport</dt><dd>Cruise operator arrangements</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">8</span><span class="d">22 Dec 2026</span><span class="w">Tuesday</span></div><div><h3>Yichang pickup and Underwater Museum</h3><p>After cruise disembarkation, pickup at Wanda Visitor Centre - Underwater Museum - hotel check-in. Overnight in Yichang. Disembarkation was previously advised at 1:30 p.m.; the meeting time at the visitor centre is to be coordinated.</p><dl class="meta"><div><dt>Overnight</dt><dd>Yichang</dd></div><div><dt>Transport</dt><dd>Visitor-centre pickup; museum and hotel transfers</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">9</span><span class="d">23 Dec 2026</span><span class="w">Wednesday</span></div><div><h3>Three Gorges Tribe</h3><p>Hotel - Three Gorges Tribe (Sanxia Renjia) - return to the hotel. Overnight in Yichang.</p><dl class="meta"><div><dt>Overnight</dt><dd>Yichang</dd></div><div><dt>Transport</dt><dd>Scenic-area excursion and hotel transfers</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">10</span><span class="d">24 Dec 2026</span><span class="w">Thursday</span></div><div><h3>Three Gorges Waterfall and train to Wuhan</h3><p>Hotel - Three Gorges Waterfall - transfer to the railway station in Yichang - high-speed train to Wuhan - hotel check-in. Overnight in Wuhan.</p><dl class="meta"><div><dt>Overnight</dt><dd>Wuhan</dd></div><div><dt>Transport</dt><dd>Sightseeing vehicle; station transfers; high-speed train</dd></div></dl></div></li>
+</ol>
+<aside class="note"><span class="k">Notes</span><div><p>The Underwater Museum venue is to be confirmed. Allow time for the station transfer after Three Gorges Waterfall on 24 December.</p><p>Train times will be selected when booking; cruise timings follow the operator's notice.</p></div></aside>
+</div>
+</section>
+
+<section class="page" id="p4" data-screen-label="04 Wuhan">
+<div class="sheet">
+<div class="run"><b>China Winter Travel Itinerary</b><span class="r"><span>15 Dec 2026 - 5 Jan 2027</span><span class="pg">04 / 08</span></span></div>
+<figure class="photo bleed"><div class="imgs" style="height:80mm"><img src="../assets/photos/yellow-crane.jpg" alt="Yellow Crane Tower and its park, Wuhan" style="object-position:50% 45%"></div><figcaption><span>Yellow Crane Tower and its park, Wuhan</span></figcaption></figure>
+<div class="chapter"><div class="marker"></div><p class="eyebrow">24 to 27 December 2026</p><h1>Wuhan</h1><p class="lede">Arrive by high-speed train on 24 December for a four-night stay combining riverside streets, cultural sights and local food.</p></div>
+<ol class="days">
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">11</span><span class="d">25 Dec 2026</span><span class="w">Friday</span></div><div><h3>A relaxed day in Wuhan</h3><p>Enjoy a relaxed morning in Wuhan following the previous day's train transfer. Explore Jianghan Road Pedestrian Street and enjoy local snacks in the evening.</p><dl class="meta"><div><dt>Overnight</dt><dd>Wuhan</dd></div><div><dt>Transport</dt><dd>Local metro or taxi; walking</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">12</span><span class="d">26 Dec 2026</span><span class="w">Saturday</span></div><div><h3>Yellow Crane Tower and old streets</h3><p>Visit Yellow Crane Tower, have lunch on Liangdao Street, then explore Tanhualin. Finish at the Hanyangmen riverside for views of the Wuhan Yangtze River Bridge.</p><dl class="meta"><div><dt>Overnight</dt><dd>Wuhan</dd></div><div><dt>Transport</dt><dd>Metro or taxi; walking</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">13</span><span class="d">27 Dec 2026</span><span class="w">Sunday</span></div><div><h3>Hubei Provincial Museum and East Lake</h3><p>Allow half a day for Hubei Provincial Museum. Afterwards, take a relaxed walk in the Tingtao area of East Lake, followed by dinner.</p><dl class="meta"><div><dt>Overnight</dt><dd>Wuhan</dd></div><div><dt>Transport</dt><dd>Metro or taxi; walking</dd></div></dl></div></li>
+</ol>
+<aside class="note"><span class="k">Notes</span><div><p>Overnight in Wuhan on 24, 25, 26 and 27 December. Suggested hotel area: Jianghan Road, close to a metro station. Reserve admission to Hubei Provincial Museum in advance.</p></div></aside>
+</div>
+</section>
+
+<section class="page" id="p5" data-screen-label="05 Changsha">
+<div class="sheet">
+<div class="run"><b>China Winter Travel Itinerary</b><span class="r"><span>15 Dec 2026 - 5 Jan 2027</span><span class="pg">05 / 08</span></span></div>
+<figure class="photo bleed"><div class="imgs" style="height:80mm"><img src="../assets/photos/orange-isle.jpg" alt="Orange Isle and the Xiang River waterfront, Changsha"></div><figcaption><span>Orange Isle and the Xiang River waterfront, Changsha</span></figcaption></figure>
+<div class="chapter"><div class="marker"></div><p class="eyebrow">28 to 30 December 2026</p><h1>Changsha</h1><p class="lede">A suggested three-night stay for Hunan culture, historic streets and Xiang River scenery.</p></div>
+<ol class="days">
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">14</span><span class="d">28 Dec 2026</span><span class="w">Monday</span></div><div><h3>Wuhan to Changsha</h3><p>Take a high-speed train to Changsha and check in at the hotel. Explore Wuyi Square and Taiping Old Street.</p><dl class="meta"><div><dt>Overnight</dt><dd>Changsha</dd></div><div><dt>Transport</dt><dd>High-speed train; local metro or taxi</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">15</span><span class="d">29 Dec 2026</span><span class="w">Tuesday</span></div><div><h3>Hunan Museum and local food</h3><p>Visit Hunan Museum, focusing on the Mawangdui Han Tombs exhibition. Rest in the afternoon, then visit Tianxin Pavilion and Pozi Street.</p><dl class="meta"><div><dt>Overnight</dt><dd>Changsha</dd></div><div><dt>Transport</dt><dd>Metro or taxi; walking</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">16</span><span class="d">30 Dec 2026</span><span class="w">Wednesday</span></div><div><h3>Yuelu Academy and Orange Isle</h3><p>Visit Yuelu Academy, Aiwan Pavilion and the lower slopes of Yuelu Mountain. Continue to Orange Isle; consider the sightseeing shuttle according to your walking preference.</p><dl class="meta"><div><dt>Overnight</dt><dd>Changsha</dd></div><div><dt>Transport</dt><dd>Metro or taxi; optional sightseeing shuttle</dd></div></dl></div></li>
+</ol>
+<aside class="note"><span class="k">Notes</span><div><p>Suggested hotel area: a quiet street near Wuyi Square with easy metro access. Reserve museum admission and confirm attraction access before visiting.</p></div></aside>
+</div>
+</section>
+
+<section class="page" id="p6" data-screen-label="06 Guilin and Yangshuo">
+<div class="sheet">
+<div class="run"><b>China Winter Travel Itinerary</b><span class="r"><span>15 Dec 2026 - 5 Jan 2027</span><span class="pg">06 / 08</span></span></div>
+<figure class="photo bleed"><div class="imgs" style="height:80mm"><img src="../assets/photos/xingping.jpg" alt="The 20-yuan banknote landscape near Xingping"></div><figcaption><span>The 20-yuan banknote landscape near Xingping</span></figcaption></figure>
+<div class="chapter"><div class="marker"></div><p class="eyebrow">31 December 2026 to 2 January 2027</p><h1>Guilin and Yangshuo</h1><p class="lede">A suggested five-night stay with limestone peaks, riverside villages and time to unwind.</p></div>
+<ol class="days">
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">17</span><span class="d">31 Dec 2026</span><span class="w">Thursday</span></div><div><h3>Changsha to Guilin</h3><p>Travel by high-speed train to Guilin and check in. Visit Elephant Trunk Hill and Dongxi Lane, then enjoy a relaxed dinner.</p><dl class="meta"><div><dt>Overnight</dt><dd>Guilin</dd></div><div><dt>Transport</dt><dd>High-speed train; local taxi</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">18</span><span class="d">1 Jan 2027</span><span class="w">Friday</span></div><div><h3>Xingping and transfer to Yangshuo</h3><p>Travel from Guilin to Xingping Ancient Town. Visit the viewpoint associated with the 20-yuan banknote, then continue to Yangshuo. Explore West Street in the evening.</p><dl class="meta"><div><dt>Overnight</dt><dd>Yangshuo</dd></div><div><dt>Transport</dt><dd>Road transfer with sightseeing stops</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">19</span><span class="d">2 Jan 2027</span><span class="w">Saturday</span></div><div><h3>Yulong River and Ten Mile Gallery</h3><p>Enjoy the Yulong River countryside, with bamboo rafting as an optional activity. Continue through Ten Mile Gallery and return to the hotel for rest.</p><dl class="meta"><div><dt>Overnight</dt><dd>Yangshuo</dd></div><div><dt>Transport</dt><dd>Local vehicle or sightseeing transport</dd></div></dl></div></li>
+</ol>
+<aside class="note"><span class="k">Notes</span><div><p>Suggested hotel areas: Central Square or Dongxi Lane in Guilin; a quiet location near West Street in Yangshuo. Bamboo rafting is optional and depends on operating conditions.</p></div></aside>
+</div>
+</section>
+
+<section class="page" id="p7" data-screen-label="07 Yangshuo and Return to Guilin">
+<div class="sheet">
+<div class="run"><b>China Winter Travel Itinerary</b><span class="r"><span>15 Dec 2026 - 5 Jan 2027</span><span class="pg">07 / 08</span></span></div>
+<figure class="photo bleed"><div class="imgs" style="height:80mm"><img src="../assets/photos/li-river.jpg" alt="Li River scenery in the Guilin region" style="object-position:50% 20%"></div><figcaption><span>Li River scenery in the Guilin region</span></figcaption></figure>
+<div class="chapter"><div class="marker"></div><p class="eyebrow">3 to 5 January 2027</p><h1>Yangshuo and Return to Guilin</h1><p class="lede">A relaxed final day in Yangshuo, followed by Guilin sightseeing and departure.</p></div>
+<ol class="days">
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">20</span><span class="d">3 Jan 2027</span><span class="w">Sunday</span></div><div><h3>Silver Cave and a relaxed afternoon</h3><p>Visit Silver Cave, followed by lunch. Keep the afternoon free for a cafe, mountain views or a leisurely stroll around Yangshuo.</p><dl class="meta"><div><dt>Overnight</dt><dd>Yangshuo</dd></div><div><dt>Transport</dt><dd>Local vehicle for the cave excursion</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">21</span><span class="d">4 Jan 2027</span><span class="w">Monday</span></div><div><h3>Return to Guilin</h3><p>Travel back to Guilin and visit Jingjiang Princes' City. Walk around Rong Lake and Shan Lake to enjoy the evening views.</p><dl class="meta"><div><dt>Overnight</dt><dd>Guilin</dd></div><div><dt>Transport</dt><dd>Road transfer; local taxi or walking</dd></div></dl></div></li>
+<li class="day"><div class="dn"><span class="k">Day</span><span class="n">22</span><span class="d">5 Jan 2027</span><span class="w">Tuesday</span></div><div><h3>Departure from Guilin</h3><p>Have breakfast and, if your flight or train schedule allows, a short local walk. Transfer to the airport or railway station for departure.</p><dl class="meta"><div><dt>Overnight</dt><dd>Journey ends</dd></div><div><dt>Transport</dt><dd>Airport or railway station transfer</dd></div></dl></div></li>
+</ol>
+<aside class="note"><span class="k">Notes</span><div><p>Departure from Guilin on 5 January is provisional. Water activities depend on weather and operating conditions; replace rafting with riverside walks if needed.</p></div></aside>
+</div>
+</section>
+
+<section class="page" id="p8" data-screen-label="08 Travel Notes and Photo Credits">
+<div class="sheet">
+<div class="run"><b>China Winter Travel Itinerary</b><span class="r"><span>15 Dec 2026 - 5 Jan 2027</span><span class="pg">08 / 08</span></span></div>
+<div class="chapter" style="padding-top:10mm"><div class="marker"></div><p class="eyebrow">Planning details and image sources</p><h1>Travel Notes and Photo Credits</h1></div>
+<div class="ngrid">
+<div><h3>Transport</h3><p>Travel by high-speed train from Yichang to Wuhan on 24 December after Three Gorges Waterfall; stay in Wuhan that night. Continue by high-speed train from Wuhan to Changsha on 28 December and Changsha to Guilin on 31 December. Final stations, trains and times will be selected when booking.</p></div>
+<div><h3>Accommodation</h3><p>Suggested areas: Jianghan Road in Wuhan; a quiet street near Wuyi Square in Changsha; Central Square or Dongxi Lane in Guilin; a quiet location near West Street in Yangshuo.</p></div>
+<div><h3>Reservations</h3><p>Reserve museum admission and check attraction opening arrangements in advance. Plan the Chongqing sightseeing day around the cruise operator's boarding deadline.</p></div>
+<div><h3>Winter activities</h3><p>Keep riverside walks flexible and confirm water activities before travel. Rafting is optional; walking and a relaxed hotel afternoon are suitable alternatives.</p></div>
+</div>
+<p class="official"><b>Official information:</b> Vista Cruises | Hubei Provincial Museum | Li River Scenic Area</p>
+<div class="strip">
+<figure><img src="../assets/photos/hongyadong.jpg" alt=""><figcaption>01</figcaption></figure>
+<figure><img src="../assets/photos/three-bridges.jpg" alt=""><figcaption>02</figcaption></figure>
+<figure><img src="../assets/photos/wu-gorge.jpg" alt=""><figcaption>03</figcaption></figure>
+<figure><img src="../assets/photos/yellow-crane.jpg" alt=""><figcaption>04</figcaption></figure>
+<figure><img src="../assets/photos/orange-isle.jpg" alt=""><figcaption>05</figcaption></figure>
+<figure><img src="../assets/photos/li-river.jpg" alt="" style="object-position:50% 15%"><figcaption>06</figcaption></figure>
+<figure><img src="../assets/photos/xingping.jpg" alt=""><figcaption>07</figcaption></figure>
+</div>
+<div class="credits">
+<h3>Photo credits</h3>
+<ol>
+<li>Hongyadong - GeoffLeng. Wikimedia Commons source. CC BY-SA 4.0.</li>
+<li>Three Natural Bridges - RoyalCathayan. Wikimedia Commons source. CC BY-SA 4.0.</li>
+<li>Wu Gorge on the Yangtze - Photnart. Wikimedia Commons source. CC BY-SA 4.0.</li>
+<li>Yellow Crane Tower and park - Gary Todd. Wikimedia Commons source. CC0 1.0.</li>
+<li>Orange Isle - EditQ. Wikimedia Commons source. CC BY-SA 4.0.</li>
+<li>Li River panorama - HALUK COMERTEL. Wikimedia Commons source. CC BY 3.0.</li>
+<li>Xingping and the 20-yuan banknote view - Michaeljscott93. Wikimedia Commons source. CC BY-SA 4.0.</li>
+</ol>
+</div>
+<aside class="note"><span class="k">Notes</span><div><p>Photographs are resized and cropped for page layout. Cropped CC BY-SA photographs retain their respective licenses. The Yangtze image depicts Wu Gorge; it is not a photograph of Vista Aurora.</p></div></aside>
+</div>
+</section>
+
+</doc-page>
+</body>
+</html>

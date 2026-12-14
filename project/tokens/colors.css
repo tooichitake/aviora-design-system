@@ -1,0 +1,21 @@
+/* Colors sampled from the Colorlib Deluxe + Major preview screenshots. */
+:root{
+/* Gold — Deluxe accent (counter band, play button, rules, active nav) */
+--gold-700:#6f5830;--gold-600:#8d703b;--gold-400:#b49a6a;--gold-200:#e6dcc8;--gold-100:#f6f2ea;--gold-50:#fbf9f4;
+/* Navy — Major structure (nav, booking panel, Book Now) */
+--navy-900:#2e3f61;--navy-700:#4c5c7e;--navy-500:#637496;--navy-200:#c9d0dd;--navy-100:#e8ebf1;
+/* Coral — Major marker bar, quote marks, input focus line */
+--coral-600:#c56f49;--coral-500:#da8661;--coral-100:#f8e7df;
+/* Neutrals */
+--ink-900:#1d2124;--ink-800:#232323;--gray-700:#555b61;--gray-600:#6c6c6c;--gray-500:#808080;--gray-400:#a6a6a6;--gray-300:#e6e6e6;--gray-200:#eeeeee;--gray-100:#f8f9fa;--white:#ffffff;
+/* Semantic */
+--success-600:#3f7d58;--warning-600:#b7832f;--danger-600:#b4473b;
+
+--text-heading:var(--ink-900);--text-heading-alt:var(--navy-900);--text-body:var(--gray-600);--text-muted:var(--gray-500);--text-inverse:var(--white);--text-accent:var(--gold-600);
+--surface-page:var(--white);--surface-alt:var(--gray-100);--surface-cream:var(--gold-100);--surface-inverse:var(--navy-900);--surface-accent:var(--gold-600);--surface-footer:var(--ink-800);
+--border-default:var(--gray-300);--border-strong:var(--gray-400);--border-accent:var(--gold-600);
+--accent:var(--gold-600);--accent-marker:var(--coral-500);--action-primary:var(--navy-900);--action-secondary:var(--navy-500);
+/* Travel — route line colours (map + timeline) */
+--route-cruise:var(--coral-500);--route-train:var(--navy-900);--route-road:var(--gold-600);--route-flight:var(--navy-500);
+--stop-current:var(--gold-600);--stop-done:var(--navy-500);--stop-upcoming:var(--gray-400);
+}

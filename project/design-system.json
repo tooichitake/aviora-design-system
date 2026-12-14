@@ -1,0 +1,66 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "icons": {
+      "files": {},
+      "name": "icons",
+      "order": []
+    },
+    "img": {
+      "files": {},
+      "name": "img",
+      "order": []
+    },
+    "licenses": {
+      "files": {},
+      "name": "licenses",
+      "order": []
+    },
+    "notes": {
+      "files": {},
+      "name": "notes",
+      "order": []
+    },
+    "photos": {
+      "files": {},
+      "name": "photos",
+      "order": []
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-10-10T18:47:52.882Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "groups": [
+    "photos",
+    "icons",
+    "img",
+    "licenses",
+    "notes"
+  ],
+  "layout": "files",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "namespace": "Ds_9df278",
+  "sections": {},
+  "title": "AVIORA",
+  "lastChange": {
+    "by": "Claude",
+    "at": "2026-11-19T16:20:00Z",
+    "via": "Claude (chat)",
+    "note": "v2.0 final: Chinese fonts (Noto Sans SC, Noto Serif SC) self-hosted and subset to GB2312; Google Fonts import removed, so the system needs no internet connection"
+  }
+}

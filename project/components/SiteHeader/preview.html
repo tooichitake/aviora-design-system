@@ -1,0 +1,15 @@
+<!-- @dsCard group="Navigation" height=330 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>SiteHeader — preview</title></head>
+<body>
+<div id="root" style="padding:0"></div>
+<script>
+  var D = window.Ds_9df278, h = React.createElement, A = '../../assets/';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style:{display:'grid',gap:14}},
+    h(D.SiteHeader, {links:['Journeys','Destinations','How we work','Journal'], active:'Journeys', languages:[{code:'en',label:'EN'},{code:'zh',label:'中文'},{code:'ar',label:'عربي'}], lang:'en'}),
+    h(D.SiteHeader, {variant:'navy', tagline:'Tailor-made China', links:['Journeys','Destinations','About'], active:'Journeys', phone:'+86 20 0000 0000'}),
+    h('div', {style:{background:'url('+A+'photos/yellow-crane.jpg) center 40%/cover, var(--navy-800)', height:130}}, h(D.SiteHeader, {variant:'glass', links:['Journeys','Destinations','Journal'], active:'Destinations'}))));
+</script>
+</body>
+</html>

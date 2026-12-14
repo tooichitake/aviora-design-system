@@ -1,0 +1,14 @@
+<!-- @dsCard group="Cards" height=480 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>PostCard — preview</title></head>
+<body>
+<div id="root" style="padding:28px"></div>
+<script>
+  var D = window.Ds_9df278, h = React.createElement, A = '../../assets/';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style:{display:'grid',gridTemplateColumns:'repeat(2, 300px)',gap:28}},
+    h(D.PostCard, {image:A+'photos/li-river.jpg', eyebrow:'Journal', title:'Five quiet days on the Li River', date:'6 Dec 2026', author:'AVIORA editors'}),
+    h(D.PostCard, {image:A+'photos/hongyadong.jpg', eyebrow:'City guide', title:'Chongqing after dark', date:'20 Nov 2026'})));
+</script>
+</body>
+</html>

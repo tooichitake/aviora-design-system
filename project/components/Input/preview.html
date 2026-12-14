@@ -1,0 +1,15 @@
+<!-- @dsCard group="Forms" height=250 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Input — preview</title></head>
+<body>
+<div id="root" style="padding:28px"></div>
+<script>
+  var D = window.Ds_9df278, h = React.createElement, A = '../../assets/';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style:{display:'grid',gridTemplateColumns:'1fr 1fr',gap:20,maxWidth:680}},
+    h(D.Input, {label:'Full name', placeholder:'As on your passport', required:true}),
+    h(D.Input, {label:'Email', type:'email', value:'guest@', onChange:function(){}, error:'Please enter a valid email.'}),
+    h('div', {style:{gridColumn:'1 / -1',display:'flex',gap:12,alignItems:'end'}}, h(D.Input, {placeholder:'Your email', variant:'underline', style:{flex:1}}), h(D.Button, {variant:'secondary'}, 'Subscribe'))));
+</script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+/* AVIORA — generated from tokens.json */
+:root, [data-theme="light"] {
+  --paper-50: #fbfaf7;
+  --paper-100: #f4f1ea;
+  --paper-200: #eae5da;
+  --paper-300: #ddd6c8;
+  --stone-500: #857d70;
+  --stone-600: #625d55;
+  --stone-800: #38352f;
+  --navy-950: #0e1522;
+  --navy-900: #16213a;
+  --navy-850: #1b2742;
+  --navy-800: #22314f;
+  --navy-700: #2e3f61;
+  --navy-500: #5a6b8c;
+  --navy-300: #a3aec4;
+  --navy-100: #e4e8f0;
+  --gold-700: #6f5830;
+  --gold-600: #8d703b;
+  --gold-400: #c9ae74;
+  --gold-300: #dcc58f;
+  --gold-100: #efe6d2;
+  --cinnabar-700: #8e2f22;
+  --cinnabar-600: #a8392a;
+  --cinnabar-300: #e59383;
+  --green-700: #2f6b48;
+  --green-300: #86c7a1;
+  --amber-700: #835d14;
+  --amber-300: #e4b866;
+  --red-700: #a53a2f;
+  --red-300: #f09489;
+  --white: #ffffff;
+  --surface-page: var(--paper-100);
+  --surface-raised: var(--paper-50);
+  --surface-alt: var(--paper-200);
+  --surface-brand: var(--navy-800);
+  --text-heading: var(--navy-900);
+  --text-body: var(--stone-800);
+  --text-muted: var(--stone-600);
+  --text-accent: var(--gold-700);
+  --text-signal: var(--cinnabar-700);
+  --text-on-brand: var(--paper-100);
+  --text-on-brand-muted: #c3c9d6;
+  --text-on-photo: var(--white);
+  --border-default: var(--paper-300);
+  --border-strong: var(--stone-500);
+  --border-accent: var(--gold-600);
+  --accent: var(--gold-600);
+  --on-accent: var(--white);
+  --signal: var(--cinnabar-600);
+  --accent-on-brand: var(--gold-400);
+  --signal-on-brand: var(--cinnabar-300);
+  --action-primary: var(--navy-900);
+  --action-primary-hover: var(--navy-700);
+  --on-primary: var(--paper-100);
+  --success: var(--green-700);
+  --warning: var(--amber-700);
+  --danger: var(--red-700);
+  --route-cruise: var(--cinnabar-600);
+  --route-train: var(--navy-700);
+  --route-road: var(--gold-600);
+  --route-flight: var(--navy-500);
+  --stop-done: var(--navy-500);
+  --stop-current: var(--gold-600);
+  --stop-halo: var(--gold-100);
+  --stop-upcoming: var(--stone-500);
+  --glass-navy: rgba(22,33,58,.74);
+  --glass-paper: rgba(244,241,234,.86);
+  --scrim: rgba(14,21,34,.55);
+  --shadow-xs: 0 1px 2px rgba(22,33,58,.06);
+  --shadow-card: 0 1px 0 rgba(22,33,58,.04),0 12px 32px -18px rgba(22,33,58,.22);
+  --shadow-panel: 0 28px 56px -24px rgba(22,33,58,.38);
+  --shadow-float: 0 32px 64px -24px rgba(14,21,34,.45);
+  --focus-ring: 0 0 0 2px #f4f1ea,0 0 0 4px #16213a;
+}
+[data-theme="dark"] {
+  --surface-page: var(--navy-950);
+  --surface-raised: var(--navy-850);
+  --surface-alt: #121b2c;
+  --surface-brand: #1e2b46;
+  --text-heading: var(--paper-100);
+  --text-body: #d9d5cc;
+  --text-muted: #a8a397;
+  --text-accent: var(--gold-400);
+  --text-signal: var(--cinnabar-300);
+  --text-on-brand: var(--paper-100);
+  --text-on-brand-muted: #b9c0cf;
+  --text-on-photo: var(--white);
+  --border-default: #2c3854;
+  --border-strong: #76819a;
+  --border-accent: var(--gold-400);
+  --accent: var(--gold-400);
+  --on-accent: var(--navy-950);
+  --signal: var(--cinnabar-300);
+  --accent-on-brand: var(--gold-400);
+  --signal-on-brand: var(--cinnabar-300);
+  --action-primary: var(--gold-400);
+  --action-primary-hover: var(--gold-300);
+  --on-primary: var(--navy-950);
+  --success: var(--green-300);
+  --warning: var(--amber-300);
+  --danger: var(--red-300);
+  --route-cruise: var(--cinnabar-300);
+  --route-train: var(--navy-300);
+  --route-road: var(--gold-400);
+  --route-flight: #7f8ba6;
+  --stop-done: var(--navy-300);
+  --stop-current: var(--gold-400);
+  --stop-halo: #3a3424;
+  --stop-upcoming: #76819a;
+  --glass-navy: rgba(14,21,34,.74);
+  --glass-paper: rgba(27,39,66,.82);
+  --scrim: rgba(0,0,0,.6);
+  --shadow-xs: 0 1px 2px rgba(0,0,0,.4);
+  --shadow-card: 0 1px 0 rgba(0,0,0,.3),0 12px 32px -18px rgba(0,0,0,.7);
+  --shadow-panel: 0 28px 56px -24px rgba(0,0,0,.8);
+  --shadow-float: 0 32px 64px -24px rgba(0,0,0,.85);
+  --focus-ring: 0 0 0 2px #0e1522,0 0 0 4px #f4f1ea;
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --container: 1200px;
+  --container-text: 680px;
+  --gutter: 32px;
+  --section-y: 120px;
+  --nav-height: 80px;
+  --marker-bar: 2px;
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+  --blur-glass: 16px;
+  --photo-zoom: 1.04;
+  --target-min: 44px;
+  --control-height: 52px;
+  --font-display: 'Newsreader', 'Noto Serif SC', 'Songti SC', 'Noto Naskh Arabic', Georgia, serif;
+  --font-sans: 'Instrument Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-zh-serif: 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+  --font-zh-sans: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-ar-serif: 'Noto Naskh Arabic', 'Geeza Pro', 'Times New Roman', serif;
+  --font-ar-sans: 'IBM Plex Sans Arabic', 'Noto Sans Arabic', 'Geeza Pro', Tahoma, sans-serif;
+}
+.ds-display { font-family: var(--font-display); font-size: 76px; line-height: 1.02; font-weight: 400; letter-spacing: -0.02em; }
+.ds-h1 { font-family: var(--font-display); font-size: 56px; line-height: 1.06; font-weight: 400; letter-spacing: -0.015em; }
+.ds-h2 { font-family: var(--font-display); font-size: 40px; line-height: 1.12; font-weight: 400; letter-spacing: -0.01em; }
+.ds-h3 { font-family: var(--font-display); font-size: 28px; line-height: 1.2; font-weight: 450; }
+.ds-h4 { font-family: var(--font-display); font-size: 22px; line-height: 1.3; font-weight: 500; }
+.ds-quote { font-family: var(--font-display); font-size: 26px; line-height: 1.42; font-weight: 380; font-style: italic; }
+.ds-stat { font-family: var(--font-display); font-size: 60px; line-height: 1; font-weight: 340; letter-spacing: -0.02em; }
+.ds-price { font-family: var(--font-display); font-size: 30px; line-height: 1.1; font-weight: 420; }
+.ds-lead { font-family: var(--font-sans); font-size: 20px; line-height: 1.6; font-weight: 400; }
+.ds-body { font-family: var(--font-sans); font-size: 17px; line-height: 1.7; font-weight: 400; }
+.ds-small { font-family: var(--font-sans); font-size: 14px; line-height: 1.55; font-weight: 400; }
+.ds-caption { font-family: var(--font-sans); font-size: 13px; line-height: 1.5; font-weight: 400; font-style: italic; }
+.ds-eyebrow { font-family: var(--font-sans); font-size: 12px; line-height: 1.4; font-weight: 600; letter-spacing: 0.16em; }
+.ds-button { font-family: var(--font-sans); font-size: 14px; line-height: 1.2; font-weight: 560; letter-spacing: 0.06em; }
+.ds-label { font-family: var(--font-sans); font-size: 14px; line-height: 1.4; font-weight: 500; }
+.ds-zh-h2 { font-family: var(--font-zh-serif); font-size: 36px; line-height: 1.35; font-weight: 600; }
+.ds-zh-body { font-family: var(--font-zh-sans); font-size: 16px; line-height: 1.85; font-weight: 400; }
+.ds-ar-h2 { font-family: var(--font-ar-serif); font-size: 36px; line-height: 1.5; font-weight: 600; }
+.ds-ar-body { font-family: var(--font-ar-sans); font-size: 17px; line-height: 1.85; font-weight: 400; }
+@font-face { font-family: 'Newsreader'; src: url('fonts/Newsreader-Variable.woff2') format('woff2'); font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Newsreader'; src: url('fonts/Newsreader-Variable-Italic.woff2') format('woff2'); font-weight: 200 800; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('fonts/InstrumentSans-Variable.woff2') format('woff2'); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('fonts/InstrumentSans-Variable-Italic.woff2') format('woff2'); font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Noto Naskh Arabic'; src: url('fonts/NotoNaskhArabic-Variable.woff2') format('woff2'); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('fonts/IBMPlexSansArabic-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('fonts/IBMPlexSansArabic-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('fonts/IBMPlexSansArabic-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Noto Sans SC'; src: url('fonts/NotoSansSC-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Noto Sans SC'; src: url('fonts/NotoSansSC-500.woff2') format('woff2'); font-weight: 500 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Noto Serif SC'; src: url('fonts/NotoSerifSC-600.woff2') format('woff2'); font-weight: 500 900; font-style: normal; font-display: swap; }

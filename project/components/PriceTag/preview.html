@@ -1,0 +1,14 @@
+<!-- @dsCard group="Booking" height=110 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>PriceTag — preview</title></head>
+<body>
+<div id="root" style="padding:28px"></div>
+<script>
+  var D = window.Ds_9df278, h = React.createElement, A = '../../assets/';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {className:'ds-row', style:{gap:40}}, h(D.PriceTag, {amount:'38,600', currency:'¥', unit:'per person'}),
+    h('div', {style:{background:'var(--surface-brand)', padding:'14px 20px'}}, h(D.PriceTag, {prefix:'From', amount:'5,400', unit:'/ person', inverse:true, underline:false})),
+    h(D.PriceTag, {amount:'420', unit:'per night', size:24, underline:false})));
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Actions" height=76 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Tag — preview</title></head>
+<body>
+<div id="root" style="padding:28px"></div>
+<script>
+  var D = window.Ds_9df278, h = React.createElement, A = '../../assets/';
+  ReactDOM.createRoot(document.getElementById('root')).render(h(function(){var s=React.useState(['Rivers']);var v=s[0],set=s[1];return h('div', {className:'ds-row'}, ['Rivers','Ancient cities','Food & tea','Mountains'].map(function(t){return h(D.Tag, {key:t, selected:v.indexOf(t)>-1, onClick:function(){set(v.indexOf(t)>-1?v.filter(function(x){return x!==t}):v.concat(t));}}, t);}));}));
+</script>
+</body>
+</html>

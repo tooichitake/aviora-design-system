@@ -1,0 +1,15 @@
+<!-- @dsCard group="Cards" height=280 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>ServiceItem — preview</title></head>
+<body>
+<div id="root" style="padding:28px"></div>
+<script>
+  var D = window.Ds_9df278, h = React.createElement, A = '../../assets/';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style:{display:'grid',gridTemplateColumns:'repeat(3, 1fr)',gap:24}},
+    h(D.ServiceItem, {icon:A+'icons/deluxe-transfer.png', title:'Private transfers', text:'Met at every station, pier and gate.'}),
+    h(D.ServiceItem, {icon:A+'icons/deluxe-restaurant.png', title:'Table reservations', text:'The dining rooms locals book ahead.'}),
+    h(D.ServiceItem, {variant:'plain', icon:A+'icons/major-hotel.png', title:'Hand-picked stays', text:'Small hotels with a sense of place.'})));
+</script>
+</body>
+</html>

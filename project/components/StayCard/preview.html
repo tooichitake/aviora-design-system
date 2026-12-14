@@ -1,0 +1,14 @@
+<!-- @dsCard group="Cards" height=560 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>StayCard — preview</title></head>
+<body>
+<div id="root" style="padding:28px;background:var(--surface-alt)"></div>
+<script>
+  var D = window.Ds_9df278, h = React.createElement, A = '../../assets/';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style:{display:'grid',gridTemplateColumns:'repeat(2, 320px)',gap:24}},
+    h(D.StayCard, {href:'#', image:A+'photos/wu-gorge.jpg', location:'Yangtze River', title:'Three Gorges by private boat', meta:'6 days · Chongqing to Yichang', price:'5,400', unit:'per person', prefix:'From', badge:'Signature'}),
+    h(D.StayCard, {href:'#', image:A+'img/stay-suite.jpg', location:'Guilin', title:'River-view suite', meta:'Breakfast and transfers included', price:'420', unit:'per night'})));
+</script>
+</body>
+</html>
